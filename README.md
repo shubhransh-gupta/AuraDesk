@@ -13,7 +13,7 @@
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/License-MIT-FFFFFF?style=for-the-badge&labelColor=18181B" alt="MIT License" />
   </a>
-  <a href="https://shubhransh-gupta.github.io/AuraDesk/">
+  <a href="https://auradesk-pro.vercel.app/">
     <img src="https://img.shields.io/badge/Website-Live_4K_Showcase-E2E8F0?style=for-the-badge&logo=safari&logoColor=000000" alt="Live Website" />
   </a>
   <img src="https://img.shields.io/badge/macOS-14.0%2B_(Sonoma_%7C_Sequoia_%7C_Tahoe)-18181B?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 14+" />
